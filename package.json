@@ -1,0 +1,11 @@
+{
+  "name": "nano-tls-proxy",
+  "version": "1.0.0",
+  "description": "Zero-dependency SNI-inspecting TCP/TLS passthrough proxy and stream router for Node.js",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
